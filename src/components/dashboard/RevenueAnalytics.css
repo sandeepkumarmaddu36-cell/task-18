@@ -1,0 +1,154 @@
+.revenue-analytics {
+  padding: 20px;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  border-radius: 10px;
+  color: white;
+  height: 100%;
+}
+
+.revenue-analytics h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.revenue-overview {
+  margin-bottom: 30px;
+}
+
+.total-revenue {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.total-revenue h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+.revenue-amount {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.revenue-change {
+  font-size: 14px;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.revenue-change.positive {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4CAF50;
+}
+
+.revenue-breakdown {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.monthly-chart {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.monthly-chart h3 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.chart-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  height: 200px;
+  padding: 20px 0;
+}
+
+.revenue-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50px;
+  background: linear-gradient(to top, #FF9800, #FFC107);
+  border-radius: 4px 4px 0 0;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.revenue-bar:hover {
+  background: linear-gradient(to top, #F57C00, #FF8F00);
+  transform: scale(1.05);
+}
+
+.bar-value {
+  position: absolute;
+  top: -25px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.bar-month {
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.revenue-sources {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.revenue-sources h3 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.source-item {
+  margin-bottom: 15px;
+}
+
+.source-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.source-name {
+  font-weight: bold;
+}
+
+.source-amount {
+  opacity: 0.8;
+}
+
+.source-bar {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.source-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4CAF50, #81C784);
+  transition: width 0.5s ease;
+}
+
+.source-percentage {
+  font-size: 12px;
+  opacity: 0.8;
+}

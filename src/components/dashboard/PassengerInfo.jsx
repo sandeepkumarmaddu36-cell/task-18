@@ -7,6 +7,10 @@ const PassengerInfo = () => {
     { id: 2, name: 'Jane Smith', ticketNo: 'TK123457', trainNo: '12501', destination: 'Delhi', status: 'Waiting' },
     { id: 3, name: 'Bob Johnson', ticketNo: 'TK123458', trainNo: '12502', destination: 'Mumbai', status: 'Boarded' },
     { id: 4, name: 'Alice Brown', ticketNo: 'TK123459', trainNo: '12502', destination: 'Mumbai', status: 'Checked In' },
+    { id: 5, name: 'Rajesh Kumar', ticketNo: 'TK123460', trainNo: '12503', destination: 'Chennai', status: 'Boarded' },
+    { id: 6, name: 'Priya Sharma', ticketNo: 'TK123461', trainNo: '12504', destination: 'Kolkata', status: 'Waiting' },
+    { id: 7, name: 'Amit Patel', ticketNo: 'TK123462', trainNo: '12505', destination: 'Pune', status: 'Checked In' },
+    { id: 8, name: 'Sneha Reddy', ticketNo: 'TK123463', trainNo: '12506', destination: 'Hyderabad', status: 'Boarded' },
   ]);
 
   return (

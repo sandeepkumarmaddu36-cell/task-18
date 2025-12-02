@@ -1,0 +1,264 @@
+.system-logs {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: box-shadow 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.system-logs:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.system-logs h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.logs-loading,
+.logs-error {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.logs-table {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.logs-table:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.logs-header {
+  display: flex;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 18px 20px;
+  font-weight: 600;
+  color: #fff;
+  border-bottom: 2px solid #5a67d8;
+}
+
+.logs-header span {
+  flex: 1;
+  text-align: left;
+  font-size: 16px;
+}
+
+.log-timestamp {
+  flex: 0 0 200px;
+}
+
+.log-level {
+  flex: 0 0 80px;
+  text-align: center;
+}
+
+.log-message {
+  flex: 1;
+}
+
+.logs-body {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.logs-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.logs-body::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.logs-body::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.logs-body::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.log-entry {
+  display: flex;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e1e8ed;
+  align-items: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.log-entry:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.log-entry.info {
+  background-color: #e8f4fd;
+}
+
+.log-entry.info:hover {
+  background-color: #d1e9f7;
+}
+
+.log-entry.warn {
+  background-color: #fef3c7;
+}
+
+.log-entry.warn:hover {
+  background-color: #fde68a;
+}
+
+.log-entry.error {
+  background-color: #fee2e2;
+}
+
+.log-entry.error:hover {
+  background-color: #fecaca;
+}
+
+.log-entry.debug {
+  background-color: #f7fafc;
+}
+
+.log-entry.debug:hover {
+  background-color: #edf2f7;
+}
+
+.log-entry span {
+  flex: 1;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.log-entry .log-timestamp {
+  flex: 0 0 200px;
+  color: #718096;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+}
+
+.log-entry .log-level {
+  flex: 0 0 80px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 11px;
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 12px;
+  margin-right: 10px;
+}
+
+.log-entry.info .log-level {
+  background-color: #4299e1;
+  color: white;
+}
+
+.log-entry.warn .log-level {
+  background-color: #ed8936;
+  color: white;
+}
+
+.log-entry.error .log-level {
+  background-color: #e53e3e;
+  color: white;
+}
+
+.log-entry.debug .log-level {
+  background-color: #a0aec0;
+  color: white;
+}
+
+.log-entry .log-message {
+  flex: 1;
+  color: #2d3748;
+  word-wrap: break-word;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .system-logs {
+    padding: 15px;
+  }
+
+  .system-logs h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .logs-header {
+    padding: 12px 15px;
+    font-size: 14px;
+  }
+
+  .log-timestamp {
+    flex: 0 0 120px;
+    font-size: 11px;
+  }
+
+  .log-level {
+    flex: 0 0 60px;
+    font-size: 10px;
+  }
+
+  .log-entry {
+    padding: 10px 15px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .log-entry .log-timestamp,
+  .log-entry .log-level,
+  .log-entry .log-message {
+    flex: none;
+    width: 100%;
+    margin-bottom: 5px;
+  }
+
+  .log-entry .log-level {
+    align-self: flex-start;
+    width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .system-logs h2 {
+    font-size: 20px;
+  }
+
+  .logs-header {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+
+  .log-entry {
+    padding: 8px 12px;
+  }
+
+  .log-entry span {
+    font-size: 13px;
+  }
+
+  .log-entry .log-timestamp {
+    font-size: 12px;
+  }
+}
+
+/* Focus states for accessibility */
+.log-entry:focus {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}

@@ -1,10 +1,6 @@
-# TODO: Add Quick Actions Functionality
+# TODO: Add Message Validation and Persistence to LiveChat
 
-- [x] Create EmergencyAlert.jsx component
-- [x] Create EmergencyAlert.css for styling
-- [x] Create CreateReport.jsx component
-- [x] Create CreateReport.css for styling
-- [x] Create DutyRoster.jsx component
-- [x] Create DutyRoster.css for styling
-- [x] Update Sidebar.jsx to add onClick handlers for quick action buttons
-- [x] Update Dashboard.jsx to import new components and add render cases for new tabs
+- [x] Add useEffect to load persisted messages from localStorage on component mount
+- [x] Update handleSendMessage to include message validation (empty check and 500 char limit)
+- [x] Update handleSendMessage to persist messages to localStorage after sending
+- [x] Test the validation and persistence functionality

@@ -12,8 +12,51 @@ const Header = ({ userData }) => {
     <header className="dashboard-header">
       <div className="header-left">
         <div className="logo-container">
-          <span className="railway-icon">🚂</span>
-          <h1>Indian Railways Dashboard</h1>
+          <div className="railway-logo">
+            <div className="logo-circle">
+              <div className="indian-flag">
+                <div className="flag-saffron"></div>
+                <div className="flag-white">
+                  <div className="ashoka-chakra">
+                    <div className="chakra-center"></div>
+                    <div className="chakra-spokes">
+                      <div className="spoke spoke-1"></div>
+                      <div className="spoke spoke-2"></div>
+                      <div className="spoke spoke-3"></div>
+                      <div className="spoke spoke-4"></div>
+                      <div className="spoke spoke-5"></div>
+                      <div className="spoke spoke-6"></div>
+                      <div className="spoke spoke-7"></div>
+                      <div className="spoke spoke-8"></div>
+                      <div className="spoke spoke-9"></div>
+                      <div className="spoke spoke-10"></div>
+                      <div className="spoke spoke-11"></div>
+                      <div className="spoke spoke-12"></div>
+                      <div className="spoke spoke-13"></div>
+                      <div className="spoke spoke-14"></div>
+                      <div className="spoke spoke-15"></div>
+                      <div className="spoke spoke-16"></div>
+                      <div className="spoke spoke-17"></div>
+                      <div className="spoke spoke-18"></div>
+                      <div className="spoke spoke-19"></div>
+                      <div className="spoke spoke-20"></div>
+                      <div className="spoke spoke-21"></div>
+                      <div className="spoke spoke-22"></div>
+                      <div className="spoke spoke-23"></div>
+                      <div className="spoke spoke-24"></div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flag-green"></div>
+              </div>
+              <div className="train-icon">🚂</div>
+            </div>
+            <div className="logo-text">
+              <h1>भारतीय रेल</h1>
+              <span className="logo-subtitle">Indian Railways</span>
+              <span className="logo-subtitle">Dashboard System</span>
+            </div>
+          </div>
         </div>
         <div className="station-info">
           <span className="station-name">{userData.station}</span>

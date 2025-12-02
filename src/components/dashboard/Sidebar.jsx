@@ -10,8 +10,18 @@ const Sidebar = ({ activeTab, setActiveTab }) => {
     { id: 'passengers', label: 'Passengers', icon: '👨‍👩‍👧‍👦' },
     { id: 'announcements', label: 'Announcements', icon: '📢' },
     { id: 'maintenance', label: 'Maintenance', icon: '🔧' },
+    { id: 'work-orders', label: 'Work Orders', icon: '📋' },
     { id: 'reports', label: 'Reports', icon: '📈' },
-    { id: 'settings', label: 'Settings', icon: '⚙️' }
+    { id: 'settings', label: 'Settings', icon: '⚙️' },
+    { id: 'weather', label: 'Weather Updates', icon: '🌤️' },
+    { id: 'feedback', label: 'Passenger Feedback', icon: '💬' },
+    { id: 'notifications', label: 'Notifications', icon: '🔔' },
+    { id: 'system-logs', label: 'System Logs', icon: '📋' },
+    { id: 'user-profile', label: 'User Profile', icon: '👤' },
+    { id: 'analytics', label: 'Analytics', icon: '📊' },
+    { id: 'live-chat', label: 'Live Chat', icon: '💬' },
+    { id: 'passenger-flow', label: 'Passenger Flow', icon: '🚶‍♂️' },
+    { id: 'revenue-analytics', label: 'Revenue Analytics', icon: '💰' }
   ];
 
   return (
